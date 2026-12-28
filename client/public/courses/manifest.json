@@ -154,6 +154,30 @@
   ],
   "assistantCourses": [
     {
+      "id": "feishu-story",
+      "title": "一份作业，怎样变成下一道练习？",
+      "file": "feishu-story.mp4",
+      "size": "1.2 MB",
+      "source": "",
+      "attachments": []
+    },
+    {
+      "id": "feishu-record",
+      "title": "学情分析助手与飞书多维表格 · 50 秒精剪",
+      "file": "feishu-record.mp4",
+      "size": "2.3 MB",
+      "source": "",
+      "attachments": []
+    },
+    {
+      "id": "teaching-record",
+      "title": "智课通与小学语文分级阅读 · 62 秒精剪",
+      "file": "teaching-record.mp4",
+      "size": "4.5 MB",
+      "source": "",
+      "attachments": []
+    },
+    {
       "id": "op-3",
       "title": "教智绘教学助手（基础交互） · 操作演示",
       "file": "op-01.mp4",
