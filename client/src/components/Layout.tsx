@@ -184,7 +184,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1" id="main-content">
+      <main className="flex-1 min-w-0 overflow-x-clip" id="main-content">
         {reducedMotion ? (
           <div key={location}>{children}</div>
         ) : (

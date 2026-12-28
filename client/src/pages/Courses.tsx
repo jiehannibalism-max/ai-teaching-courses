@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { Card, CardContent } from "@/components/ui/card";
@@ -228,8 +229,7 @@ export default function Courses() {
   return (
     <div>
       {/* Header */}
-      <section className="gradient-ocean py-14 md:py-20">
-        <div className="container">
+      <IllustratedHeader scene="lessons">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -246,7 +246,7 @@ export default function Courses() {
               <br />
               视频课程
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               从课堂提问、角色扮演到个性化辅导，按需选择视频，随时下载学习。
             </p>
             <a
@@ -257,8 +257,7 @@ export default function Courses() {
               浏览课程（{manifest.courses.length}）
             </a>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       <ResourceSection sectionId="course-resources" items={manifest.courses} manifest={manifest}
         title="全部课程" description="选择一节课播放，或展开配套资料下载讲稿、课件和思维导图。" />

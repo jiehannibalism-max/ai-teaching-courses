@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -218,8 +219,7 @@ export default function Research() {
   return (
     <div>
       {/* Header */}
-      <section className="gradient-ocean py-14 md:py-20">
-        <div className="container">
+      <IllustratedHeader scene="research">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -235,13 +235,12 @@ export default function Research() {
               研究方法论与
               <br />学术发展路径
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               为项目团队提供学术研究支撑，包括核心文献推荐、可发表期刊指南、
               研究方向建议和项目发展路径规划，助力从创新训练项目到学术成果的转化。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* Main Content */}
       <section className="py-12 md:py-16">

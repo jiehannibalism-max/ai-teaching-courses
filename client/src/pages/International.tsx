@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -14,7 +15,6 @@ import {
 } from "lucide-react";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
-const INTL_IMG = "/images/hero-banner.svg";
 
 const frameworks = [
   {
@@ -134,12 +134,7 @@ export default function International() {
   return (
     <div>
       {/* Header */}
-      <section className="relative overflow-hidden py-14 md:py-20">
-        <div className="absolute inset-0">
-          <img src={INTL_IMG} alt="" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0F1B2D]/95 via-[#0F1B2D]/70 to-[#0F1B2D]/50" />
-        </div>
-        <div className="container relative z-10">
+      <IllustratedHeader scene="world">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -155,14 +150,13 @@ export default function International() {
               全球AI教育框架
               <br />与各国实践对标
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               对标UNESCO、OECD、欧盟等国际组织的教师AI能力框架，
               梳理芬兰、韩国、新加坡等国家的AI教育实践，
               为我国民族地区教师AI素养培训提供国际参照。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* International Frameworks */}
       <section className="py-12 md:py-16">

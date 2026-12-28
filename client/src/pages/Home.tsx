@@ -24,7 +24,7 @@ import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 const HERO_IMG = "/images/teacher.webp";
 const TOOLS_IMG = "/images/desk.webp";
-const COMMUNITY_IMG = "/images/community-section.svg";
+const COMMUNITY_IMG = "/images/community.webp";
 const FALLBACK_IMG = "/og-image.svg";
 
 function AnimatedCounter({ end, duration = 2000, suffix = "" }: { end: number; duration?: number; suffix?: string }) {

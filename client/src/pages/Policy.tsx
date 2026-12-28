@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -17,7 +18,6 @@ import {
 import { toast } from "sonner";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
-const POLICY_IMG = "/images/hero-banner.svg";
 
 const nationalPolicies = [
   {
@@ -139,12 +139,7 @@ export default function Policy() {
   return (
     <div>
       {/* Header */}
-      <section className="relative overflow-hidden py-14 md:py-20">
-        <div className="absolute inset-0">
-          <img src={POLICY_IMG} alt="" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F1B2D]/95 via-[#0F1B2D]/80 to-[#0F1B2D]/60" />
-        </div>
-        <div className="container relative z-10">
+      <IllustratedHeader scene="teacher">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -160,13 +155,12 @@ export default function Policy() {
               教育数字化政策追踪
               <br />与民族地区实践
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               系统梳理国家教育数字化战略、教师AI素养相关政策文件，
               追踪民族地区教育信息化实践进展，为项目提供政策依据和方向指引。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* Policy Timeline */}
       <section className="py-12 md:py-16">
@@ -201,7 +195,7 @@ export default function Policy() {
                     </Card>
                   </div>
                   <div className="absolute left-4 md:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-primary border-2 border-white shadow-sm z-10" />
-                  <div className="flex-1 pl-10 md:pl-0">
+                  <div className="flex-1 min-w-0 pl-10 md:pl-0">
                     <span className="text-xs font-mono text-muted-foreground">
                       {item.year}
                     </span>

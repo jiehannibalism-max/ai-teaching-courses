@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -33,7 +34,6 @@ import { useLocalStorage } from "@/hooks/useLocalStorage";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { STORAGE_KEYS } from "@/lib/storage";
 
-const COMMUNITY_IMG = "/images/community-section.svg";
 
 interface Discussion {
   id: number;
@@ -408,18 +408,7 @@ export default function Community() {
   return (
     <div>
       {/* Header */}
-      <section className="relative overflow-hidden py-14 md:py-20">
-        <div className="absolute inset-0">
-          <img
-            src={COMMUNITY_IMG}
-            alt=""
-            className="w-full h-full object-cover"
-            loading="lazy"
-            decoding="async"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F1B2D]/90 via-[#0F1B2D]/75 to-[#0F1B2D]/50" />
-        </div>
-        <div className="container relative z-10">
+      <IllustratedHeader scene="community">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -434,13 +423,12 @@ export default function Community() {
             <h1 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
               连接 · 分享 · 共成长
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               借鉴GitHub的协作模式，为全国民族地区教师打造专属的学习与分享空间。
               在这里交流AI教学经验、分享教案资源、参与主题讨论，形成互助共进的专业学习共同体。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* Community Stats */}
       <section className="relative -mt-6 z-20">
@@ -577,7 +565,7 @@ export default function Community() {
           </div>
 
           <Tabs defaultValue="all" className="w-full">
-            <TabsList className="mb-6 bg-muted/50">
+            <TabsList className="mb-6 bg-muted/50 max-w-full flex-wrap h-auto">
               <TabsTrigger value="all">
                 全部 ({allDiscussions.length})
               </TabsTrigger>

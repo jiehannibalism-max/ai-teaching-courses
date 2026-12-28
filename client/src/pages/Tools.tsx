@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -24,7 +25,6 @@ import {
 import { useState, useMemo } from "react";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
-const TOOLS_IMG = "/images/tools-section.svg";
 
 type Tool = {
   name: string;
@@ -225,12 +225,7 @@ export default function Tools() {
   return (
     <div>
       {/* Header */}
-      <section className="relative overflow-hidden py-14 md:py-20">
-        <div className="absolute inset-0">
-          <img src={TOOLS_IMG} alt="" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F1B2D]/95 via-[#0F1B2D]/80 to-[#0F1B2D]/50" />
-        </div>
-        <div className="container relative z-10">
+      <IllustratedHeader scene="desk">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -246,14 +241,13 @@ export default function Tools() {
               精选AI教学工具
               <br />适合民族地区教师使用
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               我们精心筛选了{tools.length}款适合民族地区教师使用的AI工具，
               涵盖对话AI、智能体构建、图片生成、视频制作等多个类别，
               每款工具都附有教师使用场景说明和操作难度评级。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* Search & Filter */}
       <section className="py-6 border-b border-border/50 sticky top-16 z-30 bg-background/95 backdrop-blur-sm">

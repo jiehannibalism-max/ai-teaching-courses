@@ -247,14 +247,17 @@ export default function Dashboard() {
             animate: { opacity: 1, y: 0 },
             transition: { duration: 0.5 },
           })}
-          className="mb-8"
+          className="mb-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between"
         >
+          <div>
           <h1 className="text-4xl font-bold text-slate-900 dark:text-white mb-2">
             欢迎回来，教师
           </h1>
           <p className="text-slate-600 dark:text-slate-400">
             这是你的个人教学看板，实时展示学生学习进度和AI助手使用情况
           </p>
+          </div>
+          <img src={import.meta.env.BASE_URL + "images/lessons.webp"} alt="师生共同观察织锦纹样" className="w-full aspect-video object-cover rounded-2xl sm:w-64" />
         </motion.div>
 
         {/* Stats Cards */}

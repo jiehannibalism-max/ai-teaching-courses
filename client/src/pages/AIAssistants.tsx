@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { useEffect, useState } from "react";
 import {
   Bot,
@@ -38,8 +39,7 @@ export default function AIAssistants() {
   return (
     <div>
       {/* Header */}
-      <section className="gradient-ocean py-14 md:py-20">
-        <div className="container">
+      <IllustratedHeader scene="assistant">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 text-white/90 text-xs font-medium mb-5">
             <Bot className="w-3.5 h-3.5" />
             AI 智能体
@@ -47,7 +47,7 @@ export default function AIAssistants() {
           <h1 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
             智能体工具与操作课程
           </h1>
-          <p className="text-white/70 leading-relaxed max-w-2xl">
+          <p className="text-white/85 leading-relaxed max-w-2xl">
             智能体暂未开放在线使用。可先观看教智绘和语文素材检索助手的操作演示。
           </p>
           <a
@@ -57,8 +57,7 @@ export default function AIAssistants() {
             <MonitorPlay className="w-4 h-4" />
             跳到操作课程（{manifest.assistantCourses.length}）
           </a>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {manifest.assistants.length > 0 && <section className="container py-10">
           <h2 className="mb-5 text-2xl font-bold">全部智能体</h2>

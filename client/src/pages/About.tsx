@@ -1,3 +1,4 @@
+import IllustratedHeader from "@/components/IllustratedHeader";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -101,8 +102,7 @@ export default function About() {
   return (
     <div>
       {/* Header */}
-      <section className="gradient-ocean py-14 md:py-20">
-        <div className="container">
+      <IllustratedHeader scene="about">
           <motion.div
             {...motionProps({
               initial: { opacity: 0, y: 20 },
@@ -119,14 +119,13 @@ export default function About() {
               <br />人工智能素养培训课程
               <br />开发与边疆校落地验证
             </h1>
-            <p className="text-white/70 leading-relaxed">
+            <p className="text-white/85 leading-relaxed">
               中央民族大学大学生创新创业训练计划项目，由教育学院团队承担，
               致力于为中国少数民族地区中小学教师开发系统化的AI素养培训课程，
               并在边疆学校进行落地验证。
             </p>
           </motion.div>
-        </div>
-      </section>
+      </IllustratedHeader>
 
       {/* Project Highlights */}
       <section className="relative -mt-6 z-20">
