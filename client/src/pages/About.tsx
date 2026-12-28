@@ -24,41 +24,12 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 const teamMembers = [
-  {
-    name: "解嘉怡",
-    role: "项目负责人",
-    dept: "教育学院",
-    avatar: "解",
-    desc: "负责项目整体规划、课程设计与协调推进",
-  },
-  {
-    name: "魏改",
-    role: "指导教师",
-    dept: "教育学院",
-    avatar: "魏",
-    desc: "提供学术指导、研究方法论支持与质量把控",
-  },
-  {
-    name: "团队成员",
-    role: "课程开发",
-    dept: "教育学院",
-    avatar: "A",
-    desc: "参与培训课程内容开发与教案编写",
-  },
-  {
-    name: "团队成员",
-    role: "技术支持",
-    dept: "教育学院",
-    avatar: "B",
-    desc: "负责平台技术开发与AI工具集成",
-  },
-  {
-    name: "团队成员",
-    role: "调研执行",
-    dept: "教育学院",
-    avatar: "C",
-    desc: "负责民族地区实地调研与数据收集",
-  },
+  { name: "解嘉怡", role: "项目负责人" },
+  { name: "韦思霖", role: "团队成员" },
+  { name: "卢佳妮", role: "团队成员" },
+  { name: "王鹏", role: "团队成员" },
+  { name: "廖研", role: "团队成员" },
+  { name: "魏老师", role: "指导教师" },
 ];
 
 const milestones = [
@@ -196,7 +167,7 @@ export default function About() {
           <h2 className="font-display text-xl md:text-2xl font-bold text-foreground mb-8 text-center">
             项目团队
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 max-w-5xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 max-w-5xl mx-auto">
             {teamMembers.map((member, i) => (
               <motion.div
                 {...motionProps({
@@ -211,7 +182,7 @@ export default function About() {
                   <CardContent className="p-5">
                     <Avatar className="w-14 h-14 mx-auto mb-3">
                       <AvatarFallback className="bg-primary/10 text-primary font-display font-bold text-lg">
-                        {member.avatar}
+                        {member.name[0]}
                       </AvatarFallback>
                     </Avatar>
                     <h3 className="font-display font-semibold text-foreground text-sm">
@@ -220,12 +191,6 @@ export default function About() {
                     <Badge variant="outline" className="text-[10px] mt-1 mb-2">
                       {member.role}
                     </Badge>
-                    <p className="text-[11px] text-muted-foreground">
-                      {member.dept}
-                    </p>
-                    <p className="text-[11px] text-muted-foreground mt-2">
-                      {member.desc}
-                    </p>
                   </CardContent>
                 </Card>
               </motion.div>

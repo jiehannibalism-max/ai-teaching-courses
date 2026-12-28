@@ -4,9 +4,9 @@ import {
   Bot,
   ExternalLink,
   MonitorPlay,
-  Copy,
-  Check,
-  AlertCircle,
+  BookOpen,
+  Library,
+  ChartColumn,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -26,6 +26,15 @@ import {
   type AssistantItem,
   type Manifest,
 } from "@/lib/manifest";
+
+const relatedTools = [
+  { icon: BookOpen, task: "备课与提问", name: "Kimi", url: "https://www.kimi.com/",
+    hint: "输入年级、课题和教学目标，设计从理解到拓展的三道课堂问题。" },
+  { icon: Library, task: "语文素材检索", name: "国家中小学智慧教育平台", url: "https://basic.smartedu.cn/",
+    hint: "按年级和教材版本查找课文配套的教学视频与课程资源。" },
+  { icon: ChartColumn, task: "测验与学情分析", name: "问卷星", url: "https://www.wjx.cn/app/exam.aspx",
+    hint: "创建课后小测，根据各题的答题情况找出需要复习的知识点。" },
+];
 
 export default function AIAssistants() {
   const [manifest, setManifest] = useState<Manifest>(EMPTY_MANIFEST);
@@ -48,7 +57,7 @@ export default function AIAssistants() {
             智能体工具与操作课程
           </h1>
           <p className="text-white/85 leading-relaxed max-w-2xl">
-            智能体暂未开放在线使用。可先观看教智绘和语文素材检索助手的操作演示。
+            受版权和平台授权限制，本站仅展示部分智能体的操作演示。你可以观看教智绘和语文素材检索助手的演示，也可以打开下方工具自行练习。
           </p>
           <a
             href="#assistant-courses"
@@ -119,7 +128,26 @@ export default function AIAssistants() {
           </div>
       </section>}
 
-      {/* 智能体页面里多加的一个课程部分 */}
+      <section className="container py-8" aria-labelledby="related-tools">
+        <h2 id="related-tools" className="text-xl md:text-2xl font-bold">相关教学工具</h2>
+        <p className="mt-2 mb-5 text-sm text-muted-foreground">
+          以下链接在新窗口打开第三方网站，部分功能可能需要登录。请勿上传学生个人信息。
+        </p>
+        <div className="grid md:grid-cols-3 gap-4">
+          {relatedTools.map(({ icon: Icon, task, name, url, hint }) => (
+            <a key={url} href={url} target="_blank" rel="noopener noreferrer"
+              className="group flex flex-col gap-3 rounded-xl border bg-card p-5 transition-colors hover:border-primary/50 focus-visible:outline-primary">
+              <h3 className="flex items-center gap-2 font-semibold">
+                <Icon className="size-5 text-primary" />{task}
+              </h3>
+              <p className="flex-1 text-sm leading-relaxed text-muted-foreground">{hint}</p>
+              <span className="flex items-center gap-1.5 text-sm font-medium text-primary group-hover:underline">
+                {name}<ExternalLink className="size-4 shrink-0" />
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
       <div className="border-t border-border/50 gradient-subtle">
         <ResourceSection
           sectionId="assistant-courses"

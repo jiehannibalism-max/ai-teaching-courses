@@ -272,7 +272,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <ul className="space-y-2 text-sm text-white/50">
                 <li>中央民族大学教育学院</li>
                 <li>项目负责人：解嘉怡</li>
-                <li>指导教师：魏改老师</li>
+                <li>团队成员：韦思霖、卢佳妮、王鹏、廖研</li>
+                <li>指导教师：魏老师</li>
                 <li>北京市海淀区中关村南大街27号</li>
               </ul>
             </div>
