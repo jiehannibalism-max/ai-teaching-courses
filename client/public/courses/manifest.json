@@ -1,0 +1,188 @@
+{
+  "releaseBase": "",
+  "localBase": "media/",
+  "configured": true,
+  "note": "",
+  "courses": [
+    {
+      "id": "course-01",
+      "title": "AI 辅助创建探究式问题与提示",
+      "file": "course-01.mp4",
+      "size": "38.9 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "AI辅助创建探究式问题与提示_原文.docx",
+          "file": "course-01-1.docx",
+          "size": "7.0 MB",
+          "source": ""
+        },
+        {
+          "name": "AI辅助创建探究式问题与提示_导读.docx",
+          "file": "course-01-2.docx",
+          "size": "7.5 MB",
+          "source": ""
+        },
+        {
+          "name": "AI辅助创建探究式问题与提示_思维导图.xmind",
+          "file": "course-01-3.xmind",
+          "size": "0.0 MB",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "course-02",
+      "title": "AI 角色扮演在课堂中的实战运用",
+      "file": "course-02.mp4",
+      "size": "11.7 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "AI角色扮演在课堂中的实战运用_原文.docx",
+          "file": "course-02-1.docx",
+          "size": "5.8 MB",
+          "source": ""
+        },
+        {
+          "name": "AI角色扮演在课堂中的实战运用_导读.docx",
+          "file": "course-02-2.docx",
+          "size": "6.2 MB",
+          "source": ""
+        },
+        {
+          "name": "AI角色扮演在课堂中的实战运用_思维导图.xmind",
+          "file": "course-02-3.xmind",
+          "size": "0.0 MB",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "course-03",
+      "title": "教智绘教学助手（基础交互）",
+      "file": "course-03.mp4",
+      "size": "108.7 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "教智绘教学助手授课视频_PPT.pptx",
+          "file": "course-03-1.pptx",
+          "size": "9.9 MB",
+          "source": ""
+        },
+        {
+          "name": "教智绘教学助手授课视频_原文.docx",
+          "file": "course-03-2.docx",
+          "size": "9.8 MB",
+          "source": ""
+        },
+        {
+          "name": "教智绘教学助手授课视频_思维导图.xmind",
+          "file": "course-03-3.xmind",
+          "size": "0.0 MB",
+          "source": ""
+        },
+        {
+          "name": "授课演示.pptx",
+          "file": "course-03-4.pptx",
+          "size": "41.9 MB",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "course-04",
+      "title": "中小学语文课文音视频素材智能检索助手",
+      "file": "course-04.mp4",
+      "size": "131.5 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "中小学语文课文音视频素材智能检索助手授课视频_原文.docx",
+          "file": "course-04-1.docx",
+          "size": "6.0 MB",
+          "source": ""
+        },
+        {
+          "name": "中小学语文课文音视频素材智能检索助手授课视频_导读.docx",
+          "file": "course-04-2.docx",
+          "size": "6.4 MB",
+          "source": ""
+        },
+        {
+          "name": "中小学语文课文音视频素材智能检索助手授课视频_思维导图.xmind",
+          "file": "course-04-3.xmind",
+          "size": "0.0 MB",
+          "source": ""
+        },
+        {
+          "name": "授课演示.pptx",
+          "file": "course-04-4.pptx",
+          "size": "91.1 MB",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "course-05",
+      "title": "AI 个性化辅导进阶",
+      "file": "course-05.mp4",
+      "size": "27.2 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "第9课 AI个性化辅导进阶_原文.docx",
+          "file": "course-05-1.docx",
+          "size": "9.2 MB",
+          "source": ""
+        },
+        {
+          "name": "第9课 AI个性化辅导进阶_导读.docx",
+          "file": "course-05-2.docx",
+          "size": "9.7 MB",
+          "source": ""
+        },
+        {
+          "name": "第9课 AI个性化辅导进阶_思维导图.xmind",
+          "file": "course-05-3.xmind",
+          "size": "0.0 MB",
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "assistantCourses": [
+    {
+      "id": "op-3",
+      "title": "教智绘教学助手（基础交互） · 操作演示",
+      "file": "op-01.mp4",
+      "size": "39.7 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "教智绘教学助手操作成果图.png",
+          "file": "op-01.png",
+          "size": "0.7 MB",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "op-4",
+      "title": "中小学语文课文音视频素材智能检索助手 · 操作演示",
+      "file": "op-02.mp4",
+      "size": "88.5 MB",
+      "source": "",
+      "attachments": [
+        {
+          "name": "演示成果图.png",
+          "file": "op-02.png",
+          "size": "2.0 MB",
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "assistants": []
+}
